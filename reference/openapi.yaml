@@ -2506,8 +2506,7 @@ components:
         receipt_url:
           type: string
           description: URL for the ZRA receipt.
-          example: >-
-            https://sandboxportal.zra.org.zm/common/link/ebm/receipt/indexEbmReceiptData?Data=2002720806000YXO7XG3HRQ7OOWDH
+          example: https://sandboxportal.zra.org.zm/common/link/ebm/receipt/indexEbmReceiptData?Data=2002720806000YXO7XG3HRQ7OOWDH
           format: url
         status:
           type: string
@@ -3075,8 +3074,7 @@ components:
         receipt_url:
           type: string
           description: URL for the ZRA receipt.
-          example: >-
-            https://sandboxportal.zra.org.zm/common/link/ebm/receipt/indexEbmReceiptData?Data=2002720806000YXO7XG3HRQ7OOWDH
+          example: https://sandboxportal.zra.org.zm/common/link/ebm/receipt/indexEbmReceiptData?Data=2002720806000YXO7XG3HRQ7OOWDH
           format: url
         status:
           type: string
