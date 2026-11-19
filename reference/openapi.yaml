@@ -3,7 +3,7 @@ info:
   title: DigiTax Zambia API Endpoints
   description: DigiTax Zambia Public API
   version: '3'
-  termsOfService: https://docs.digitax.tech/page/terms
+  termsOfService: https://digitax.tech/terms
   contact:
     name: DigiTax
     url: https://digitax.tech
@@ -739,7 +739,7 @@ paths:
                 phone:
                   type: string
                   description: The supplier's phone number.
-                  example: 260712345678
+                  example: '+260712345678'
       responses:
         '200':
           description: Success
@@ -846,7 +846,7 @@ paths:
                     The date the purchase was made, in YYYY-MM-DD format. Future
                     dates are rejected.
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                 supplier_tin:
                   type: string
                   description: >-
@@ -1145,7 +1145,7 @@ paths:
                     dates earlier than 29 days before or later than 29 days
                     after the current time in Africa/Lusaka.
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                 currency_code:
                   type: string
                   description: >-
@@ -1380,7 +1380,7 @@ paths:
                     The date the goods or services were returned, in YYYY-MM-DD
                     format. Future dates are rejected.
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                 sale_id:
                   type: string
                   description: The DigiTax ID of the original sale to credit.
@@ -1537,7 +1537,7 @@ paths:
                   description: >-
                     The date of the debit note, in YYYY-MM-DD format. Future
                     dates are rejected.
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   format: date
                 sale_id:
                   type: string
@@ -1886,7 +1886,7 @@ components:
       properties:
         notice_number:
           type: string
-          example: 3
+          example: '03'
           description: The notice number assigned by ZRA.
         notice_date:
           type: string
@@ -2519,7 +2519,7 @@ components:
         sale_date:
           type: string
           description: The date of the sale in YYYY-MM-DD format.
-          example: '2026-07-14'
+          example: '2026-11-18'
         created_at:
           type: string
           description: >-
@@ -2739,7 +2739,7 @@ components:
         purchase_status_code:
           type: string
           description: The ZRA purchase status code.
-          example: 2
+          example: '02'
         item_list:
           type: array
           description: The items and amounts included in the purchase.
@@ -3087,7 +3087,7 @@ components:
         sale_date:
           type: string
           description: The date of the sale in YYYY-MM-DD format.
-          example: '2026-07-14'
+          example: '2026-11-18'
         created_at:
           type: string
           description: >-
@@ -3134,7 +3134,7 @@ components:
             phone:
               type: string
               description: The business's phone number.
-              example: 260712345678
+              example: '+260712345678'
             location:
               type: string
               description: The business's location.
@@ -3163,7 +3163,7 @@ components:
             phone:
               type: string
               description: The customer's phone number.
-              example: 260712345678
+              example: '+260712345678'
         items:
           type: array
           description: The sale line items shown on the receipt.
