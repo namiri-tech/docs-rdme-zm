@@ -241,8 +241,8 @@ paths:
         - Items
       summary: Update an item
       description: >-
-        Updates the supplied name or prices for the item identified by its
-        DigiTax ID.
+        Updates the supplied name, prices or tax category codes for the item
+        identified by its DigiTax ID.
       security:
         - apiKeyAuth: []
       requestBody:
@@ -272,6 +272,47 @@ paths:
                     with up to four decimal places. Omitted or zero values leave
                     the current price unchanged.
                   example: 1000
+                vat_category_code:
+                  type: string
+                  description: >-
+                    The updated code for the item's VAT category. See the VAT
+                    entries in the [Taxation Type Codes
+                    table](https://zm.docs.digitax.tech/docs/items-general-data-attributes#taxation-type-codes).
+                    Supplying it replaces all of the item's tax category codes
+                    with the ones in this request, so any of ipl_category_code,
+                    tl_category_code, excise_category_code or tot_category_code
+                    left out are cleared. Omit it to leave all tax category
+                    codes unchanged.
+                  example: A
+                ipl_category_code:
+                  type: string
+                  description: >-
+                    The updated code for the item's Insurance Premium Levy
+                    category, IPL1 or IPL2 without hyphens. Requires
+                    vat_category_code. Cannot be combined with tl_category_code
+                    or excise_category_code, and requires a VAT category with a
+                    zero tax rate.
+                  example: IPL1
+                tl_category_code:
+                  type: string
+                  description: >-
+                    The updated code for the item's Tourism Levy category.
+                    Requires vat_category_code. Cannot be combined with
+                    ipl_category_code or excise_category_code.
+                  example: TL
+                excise_category_code:
+                  type: string
+                  description: >-
+                    The updated code for the item's excise duty category.
+                    Requires vat_category_code. Cannot be combined with
+                    ipl_category_code or tl_category_code.
+                  example: EXEEG
+                tot_category_code:
+                  type: string
+                  description: >-
+                    The updated code for the item's turnover tax category.
+                    Requires vat_category_code.
+                  example: TOT
       responses:
         '200':
           description: Success
