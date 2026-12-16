@@ -23,8 +23,11 @@ navigation:
     hidden: true
     icon: far fa-comments
   - kind: url
+    url: https://ae.docs.digitax.tech
+    name: 🇦🇪 AE
+  - kind: url
     url: https://ke.docs.digitax.tech
     name: 🇰🇪 KE
   - kind: url
     url: https://ng.docs.digitax.tech
-    name: 🇳🇬 NG API Docs
+    name: 🇳🇬 NG
