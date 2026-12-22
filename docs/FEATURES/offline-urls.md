@@ -2,18 +2,19 @@
 title: Offline URLs
 deprecated: false
 hidden: false
+icon: far fa-link-broken
 metadata:
   robots: index
 ---
 # Overview for offline URLs
 
-To promptly update a customer or a business about a sale's progress, sync to KRA; DigiTax has a new offline URL feature.
+To promptly update a customer or a business about a sale's progress, sync to ZRA; DigiTax has a new offline URL feature.
 
 Meaning that when integrating, you can formulate a QR code immediately to mitigate the following scenarios where:
 
 * Your system is running offline
 * Your system has an intermittent connection to DigiTax API
-* There's extended downtime on eTIMS, and we have not resolved the transaction on the DigiTax API side
+* There's extended downtime on ZRA, and we have not resolved the transaction on the DigiTax API side
 
 ## Format
 
@@ -25,7 +26,7 @@ Example: [https://receipt.dg.tax/zm/business_01M8R74M1K3SHEC61JQXY6V574/SAL26-35
 
 There are two ways: via the DigiTax Dashboard and via the API.
 
-### via the DigiTax Dashboard
+### Via the DigiTax Dashboard
 
 `business_id` is the alphanumeric value in the path when logged into the dashboard and viewing your business account.
 
@@ -38,7 +39,7 @@ The business_id would be **`business_01M8R74M1K3SHEC61JQXY6V574`** which:
 * is after the "_.../businesses/_"
 * and has a prefix "business_"
 
-<Image align="center" src="https://files.readme.io/563e37eb0dc1527ab0c2f07417959dfab9d6862f5ac3986b939269f9e0d47a64-Screenshot_2026-03-10_at_12.32.062x.png" />
+<Image src="https://files.readme.io/a98903c7f424e2cebc58acffe79322576e3add1d59345d135e9392158658e1c8-Screenshot_2026-12-22_at_12.36.18.png" border={true} framed={true} />
 
 ## What is the `trader_invoice_number`?
 
@@ -61,17 +62,15 @@ The `trader_invoice_number` is the alphanumeric identifier you generate or pick 
 If the transaction is complete, like the one above, you have a link to view the ZRA verification.
 URL of a complete transaction.
 
-See screenshot below.
+See the screenshot below.
 
-<Image align="center" src="https://files.readme.io/87e07673d0f2b2426654aec5614f93c8e2545772bc732a1e9137d215304d99e3-A2.png" />
+<Image src="https://files.readme.io/fc0f1b0af3e32d953988f5fdd0aa7b1bda2d42a727b5e2cb5a28ceae6e7bb951-Screenshot_2026-12-22_at_12.41.06.png" border={true} framed={true} />
 
 ## Other statuses
 
-If the transaction is yet to be received on DigiTax, we get a page similar to the screenshot below - No sales details, and no ZRA link.
+If the transaction is yet to be received on DigiTax, we get a page similar to the screenshot below - No sales details and no ZRA link.
 
 * URL of a non-existing (from DigiTax's perspective) transaction: \<[https://receipt.dg.tax/zm/business_01M8R74M1K3SHEC61JQXY6V574/00](https://receipt.dg.tax/zm/business_01M8R74M1K3SHEC61JQXY6V574/00)>
-  See screenshot below.
+  See the screenshot below.
 
-  <Image align="center" src="https://files.readme.io/d713084d262969c8556496da8e33fd854bdb140a6a0678429df14355661437c4-A3.png" />
-
-<br />
+<Image src="https://files.readme.io/288be2e59ec110faf9fce310890d11926621a34594444a4982b86d4372e5e883-Screenshot_2026-12-22_at_12.41.22.png" border={true} framed={true} />
