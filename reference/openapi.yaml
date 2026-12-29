@@ -68,7 +68,7 @@ paths:
                     Classification
                     Table](https://zm.docs.digitax.tech/docs/items-item-classification-table)
                     for sandbox and production codes.
-                  example: '15000000'
+                  example: '50221109'
                 item_type_code:
                   type: string
                   description: >-
@@ -2246,7 +2246,7 @@ components:
             Classification
             Table](https://zm.docs.digitax.tech/docs/items-item-classification-table)
             for sandbox and production codes.
-          example: 99020000
+          example: '50221109'
         item_type_code:
           type: string
           description: >-
@@ -2904,7 +2904,7 @@ components:
             Classification
             Table](https://zm.docs.digitax.tech/docs/items-item-classification-table)
             for sandbox and production codes.
-          example: '50102518'
+          example: '55101509'
         item_code:
           type: string
           description: The item code recorded for the purchase line.
