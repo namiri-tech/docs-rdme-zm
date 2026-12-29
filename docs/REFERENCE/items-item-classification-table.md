@@ -10,7 +10,7 @@ metadata:
 
 An item classification code is an 8-digit code that identifies the type of good or service an item is. It is required as the `item_class_code` when you [create an item](ref:post_items).
 
-Only codes on this list are accepted. The list holds only specific product codes (the most detailed level of the classification), so there is no general or catch-all code for a category: choose the code that describes the product itself. Medicines are listed by generic ingredient, never by brand name, so look up a branded product by its active ingredient.
+Only codes on this list are accepted. The list holds only specific product codes (the most detailed level of the classification), so there is no general or catch-all code for a category: choose the code that describes the product itself. Medicines are listed by generic ingredient, never by brand name, so look up a branded product by its active ingredient. For a step-by-step method and examples, see [Which item class code should I use?](doc:which-item-class-code-should-i-use).
 
 The full list has 149,834 codes, so it is provided as files to download and search. Each entry has two fields:
 
