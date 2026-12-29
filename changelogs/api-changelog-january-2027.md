@@ -4,7 +4,7 @@ author: Rebeccah Wambui
 hidden: true
 published_at: '2026-12-29T09:36:51.678Z'
 ---
-**Changed:** VAT rate, sale and note validation. **Added:** value credit notes, service charge, insurance, non-resident buyers and sync errors
+**Changed:** VAT rate, sale and note validation.<br />**Added:** value credit notes, service charge, insurance, non-resident buyers and sync errors
 
 # Summary
 
