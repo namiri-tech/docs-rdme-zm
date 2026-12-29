@@ -92,7 +92,7 @@ Below are the attributes used in the API requests and responses above.
       </td>
 
       <td>
-        Represents Item Classification Code. See [Items classification table](doc:items-item-classification-table) for context - `"5059690800"`
+        Represents Item Classification Code. See [Items classification table](doc:items-item-classification-table) for context - `"50596908"`
       </td>
     </tr>
 
