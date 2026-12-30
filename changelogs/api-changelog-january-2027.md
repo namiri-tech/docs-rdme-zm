@@ -1,7 +1,7 @@
 ---
 title: '# API ChangeLog - January 2027'
 author: Rebeccah Wambui
-hidden: true
+hidden: false
 published_at: '2026-12-29T09:36:51.678Z'
 ---
 **Changed:** VAT rate, sale and note validation.<br />**Added:** value credit notes, service charge, insurance, non-resident buyers and sync errors
